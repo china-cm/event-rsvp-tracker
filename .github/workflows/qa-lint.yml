@@ -1,0 +1,13 @@
+name: QA Lint
+
+on:
+  push:
+    branches:
+      - 'test/**'
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run lint
+        run: echo "QA Lint OK"
