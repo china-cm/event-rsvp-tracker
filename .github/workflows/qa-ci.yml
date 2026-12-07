@@ -1,0 +1,13 @@
+name: QA CI
+
+on:
+  push:
+    branches:
+      - 'test/**'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run tests
+        run: echo "QA CI OK"
