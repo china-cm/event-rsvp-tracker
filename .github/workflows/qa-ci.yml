@@ -11,5 +11,5 @@ jobs:
     steps:
       - name: Run tests
         run: |
-          echo "QA CI failing intentionally"
+          echo "QA CI failing intentionally - run 2"
           exit 1
