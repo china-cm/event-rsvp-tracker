@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Run tests
-        run: echo "QA CI OK"
+        run: echo "QA CI OK - run 2"
